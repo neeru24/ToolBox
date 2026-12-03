@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToolBox · Developer Toolkit</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#json"><span class="mark">TB</span><span>ToolBox<small>Developer toolkit</small></span></a>
+    <nav id="nav" aria-label="Tools"></nav>
+  </aside>
+  <main class="main"><header class="head"><h1 id="title"></h1><p id="desc"></p></header><section id="view"></section></main>
+</div>
+<div id="toast" role="status"></div>
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/marked.js"></script>
+<script src="vendor/purify.js"></script>
+<script src="vendor/beautifier.js"></script>
+<script src="js/app.js"></script>
+<script src="js/tools/json.js"></script>
+<script src="js/tools/qr.js"></script>
+<script src="js/tools/markdown.js"></script>
+<script src="js/tools/color.js"></script>
+<script src="js/tools/password.js"></script>
+<script src="js/tools/regex.js"></script>
+<script src="js/tools/format.js"></script>
+<script>ToolBox.start();</script>
+</body>
+</html>
