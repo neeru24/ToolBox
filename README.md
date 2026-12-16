@@ -2,7 +2,7 @@
 
 Browser-based developer utilities. No build step, no backend, nothing leaves your machine.
 
-**Tools:** JSON formatter · QR generator · Markdown previewer · Color picker · Password generator · Regex tester · Code formatter
+**Tools:** JSON formatter · QR generator · Markdown previewer · Color picker · Password generator · Regex tester · Code formatter · Timestamp converter · Base64 encoder/decoder · URL encoder/decoder · JWT decoder
 
 ## Run
 Open `index.html` in a browser, or serve the folder: `npx serve .` / `python3 -m http.server`.
